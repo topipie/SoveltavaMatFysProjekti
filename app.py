@@ -16,8 +16,8 @@ st.write("Kävelyn analysointi phyfox-sovelluksen avulla mitatun kiihtyvyys- ja 
 
 # DATAN LUKEMINEN
 
-df = pd.read_csv("Data/Linear Accelerometer.csv")
-gps = pd.read_csv("Data/Location.csv")
+df = pd.read_csv("https://raw.githubusercontent.com/topipie/SoveltavaMatFysProjekti/refs/heads/main/data/Linear%20Accelerometer.csv")
+gps = pd.read_csv("https://raw.githubusercontent.com/topipie/SoveltavaMatFysProjekti/refs/heads/main/data/Location.csv")
 
 t = df["Time (s)"]
 s = df["Y (m/s^2)"]
